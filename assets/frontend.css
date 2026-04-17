@@ -1,0 +1,138 @@
+.zzpb-product-card,
+.woocommerce div.product div.images,
+.woocommerce ul.products li.product {
+    position: relative;
+}
+
+.zzpb-badge-group {
+    position: absolute;
+    z-index: 999;
+    display: flex;
+    gap: var(--zzpb-gap, 8px);
+    flex-wrap: wrap;
+    pointer-events: none;
+}
+
+.zzpb-badge-group--horizontal {
+    flex-direction: row;
+}
+
+.zzpb-badge-group--vertical {
+    flex-direction: column;
+}
+
+.zzpb-badge-group--top-left {
+    top: 12px;
+    left: 12px;
+}
+
+.zzpb-badge-group--top-right {
+    top: 12px;
+    right: 12px;
+}
+
+.zzpb-badge-group--bottom-left {
+    bottom: 12px;
+    left: 12px;
+}
+
+.zzpb-badge-group--bottom-right {
+    bottom: 12px;
+    right: 12px;
+}
+
+.zzpb-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 28px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: var(--zzpb-bg-color, #0f172a);
+    color: var(--zzpb-text-color, #ffffff);
+    font-size: 12px;
+    line-height: 1;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    box-shadow: 0 8px 18px rgba(15, 23, 42, 0.14);
+}
+
+.zzpb-badge--preset-2 {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 16px 6px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--zzpb-text-color);
+    background: var(--zzpb-bg-color);
+
+    clip-path: polygon(
+        0 0,
+        calc(100% - 12px) 0,
+        100% 50%,
+        calc(100% - 12px) 100%,
+        0 100%
+    );
+
+    border-radius: 4px 0 0 4px;
+}
+
+.zzpb-badge--preset-3 {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 6px 14px 6px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+
+    color: var(--zzpb-text-color);
+    background: var(--zzpb-bg-color);
+
+    border-radius: 999px;
+
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+
+    overflow: hidden;
+}
+
+.zzpb-badge--preset-3::after {
+    content: "";
+    position: absolute;
+    right: -8px;
+    top: 50%;
+    transform: translateY(-50%) rotate(45deg);
+
+    width: 16px;
+    height: 16px;
+
+    background: var(--zzpb-bg-color);
+
+    box-shadow: 2px -2px 6px rgba(0, 0, 0, 0.08);
+}
+.zzpb-badge--preset-3 {
+    transition: all 0.2s ease;
+}
+
+.zzpb-badge--preset-3:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
+}
+
+
+
+.zzpb-hide-theme-badges .onsale,
+.zzpb-hide-theme-badges span.onsale,
+.zzpb-hide-theme-badges .sale-badge,
+.zzpb-hide-theme-badges .outofstock-badge,
+.zzpb-hide-theme-badges .woocommerce-badge,
+.zzpb-hide-theme-badges .badge:not(.zzpb-badge),
+.zzpb-hide-theme-badges [class*="sale-badge"],
+.zzpb-hide-theme-badges [class*="product-badge"]:not(.zzpb-badge-group):not(.zzpb-badge) {
+    display: none !important;
+    visibility: hidden !important;
+}

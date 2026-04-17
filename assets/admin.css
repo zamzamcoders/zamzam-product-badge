@@ -1,0 +1,260 @@
+.zzpb-admin {
+    max-width: 1180px;
+}
+
+.zzpb-admin__form {
+    margin-top: 20px;
+}
+
+.zzpb-admin__footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 24px;
+}
+
+.zzpb-admin__footer--top {
+    margin-bottom: 16px;
+    margin-top: 0;
+}
+
+.zzpb-grid {
+    display: grid;
+    gap: 24px;
+}
+
+.zzpb-tabs {
+    display: grid;
+    gap: 20px;
+}
+
+.zzpb-tabs__nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.zzpb-tab {
+    border: 1px solid #d0d7e2;
+    background: #fff;
+    color: #0f172a;
+    border-radius: 999px;
+    padding: 10px 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.zzpb-tab.is-active {
+    background: #2271b1;
+    border-color: #2271b1;
+    color: #fff;
+}
+
+.zzpb-tab-panel {
+    display: none;
+}
+
+.zzpb-tab-panel.is-active {
+    display: block;
+}
+
+.zzpb-card {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 14px;
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+    overflow: hidden;
+}
+
+.zzpb-card__head {
+    padding: 22px 24px;
+    border-bottom: 1px solid #eef2f7;
+}
+
+.zzpb-card__head--row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.zzpb-card__head h2,
+.zzpb-badge-box__head h3 {
+    margin: 0 0 6px;
+}
+
+.zzpb-card__head p,
+.zzpb-badge-box__head p,
+.zzpb-field p {
+    margin: 0;
+    color: #526072;
+}
+
+.zzpb-fields,
+.zzpb-badge-box__body {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 24px;
+    margin-right: 50px;
+}
+
+.zzpb-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+}
+
+.zzpb-field label {
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.zzpb-field input[type="text"],
+.zzpb-field input[type="number"],
+.zzpb-field select {
+    min-height: 42px;
+    max-width: 100%;
+    border: 1px solid #d1d7e1;
+}
+
+.zzpb-field--switch {
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+    gap: 16px;
+    border: 1px solid #eef2f7;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.zzpb-field__content {
+    flex: 1 1 auto;
+}
+
+.zzpb-field__label-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.zzpb-switch {
+    position: relative;
+    display: inline-flex;
+    width: 50px;
+    height: 28px;
+}
+
+.zzpb-switch input {
+    display: none;
+}
+
+.zzpb-switch__slider {
+    position: absolute;
+    inset: 0;
+    border-radius: 999px;
+    background: #cbd5e1;
+    transition: background 0.2s ease;
+}
+
+.zzpb-switch__slider::before {
+    content: "";
+    position: absolute;
+    width: 22px;
+    height: 22px;
+    left: 3px;
+    top: 3px;
+    border-radius: 50%;
+    background: #fff;
+    transition: transform 0.2s ease;
+}
+
+.zzpb-switch input:checked + .zzpb-switch__slider {
+    background: #2271b1;
+}
+
+.zzpb-switch input:checked + .zzpb-switch__slider::before {
+    transform: translateX(22px);
+}
+
+.zzpb-badges {
+    display: grid;
+    gap: 16px;
+    padding: 24px;
+}
+
+.zzpb-badge-box {
+    border: 1px solid #dbe4ee;
+    border-radius: 14px;
+    background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+}
+
+.zzpb-badge-box__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 18px 20px;
+    border-bottom: 1px solid #eef2f7;
+}
+
+.zzpb-badge-box__actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.zzpb-badge-box.is-collapsed .zzpb-badge-box__body {
+    display: none;
+}
+
+.zzpb-empty-state {
+    padding: 22px;
+    border: 1px dashed #cbd5e1;
+    border-radius: 12px;
+    color: #526072;
+    text-align: center;
+}
+
+.zzpb-pro-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 42px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #0f172a;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.zzpb-field--locked {
+    opacity: 0.72;
+}
+
+.zzpb-field--locked select,
+.zzpb-field--locked .select2-container {
+    pointer-events: none;
+}
+
+.zzpb-field--conditional.is-hidden {
+    display: none;
+}
+
+@media (max-width: 782px) {
+    .zzpb-tabs__nav,
+    .zzpb-card__head--row,
+    .zzpb-badge-box__head,
+    .zzpb-field--switch {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .zzpb-admin__footer {
+        justify-content: stretch;
+    }
+}
